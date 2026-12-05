@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.docx
+PaperA_draft*
+PaperA_manuscript*
+PaperA_highlights*
+PaperB_*

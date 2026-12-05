@@ -1,0 +1,146 @@
+[
+ {
+  "test": "EM-1",
+  "economies": 81,
+  "window": "full confirmation history",
+  "rule": ">= 3 of 4 horizons with HAC one-sided p < 0.05 and pooled reduction >= 3%",
+  "verdict": "PASSED",
+  "pooled": 0.04694263366670093,
+  "per_h": {
+   "1": 0.033038878235882696,
+   "3": 0.06890341910450948,
+   "6": 0.06411635129573867,
+   "12": 0.034365920569466746
+  },
+  "stat": "4 of 4 horizons significant",
+  "secondary": ""
+ },
+ {
+  "test": "AE-1",
+  "economies": 36,
+  "window": "full confirmation history",
+  "rule": ">= 3 of 4 horizons with HAC one-sided p < 0.05 and pooled reduction >= 3%",
+  "verdict": "PASSED",
+  "pooled": 0.07770447603738362,
+  "per_h": {
+   "1": 0.0938117306605063,
+   "3": 0.0987794547100177,
+   "6": 0.01580082434696828,
+   "12": 0.1028336155177767
+  },
+  "stat": "3 of 4 horizons significant",
+  "secondary": ""
+ },
+ {
+  "test": "HB-1",
+  "economies": 36,
+  "window": "2025-04..2026-06",
+  "rule": "t_adj = t / 1.1697 > 1.645 and pooled reduction > 0",
+  "verdict": "NOT PASSED",
+  "pooled": -0.05412453861071653,
+  "per_h": {
+   "1": -0.0013951392218150005,
+   "3": -0.015789099603438217,
+   "6": -0.16701922620899623,
+   "12": -0.01183617152857086
+  },
+  "stat": "t_adj -1.19",
+  "secondary": "nearest-20: -20.4% (t_adj -1.13); all 118 scored: -5.1% (t_adj -1.24)"
+ },
+ {
+  "test": "AE-2",
+  "economies": 35,
+  "window": "2025-04..2026-06",
+  "rule": "A1: naive t > 2.742 and pooled reduction > 0",
+  "verdict": "NOT PASSED",
+  "pooled": -0.12175733558004809,
+  "per_h": {
+   "1": 0.07786580752004513,
+   "3": 0.024472389355811086,
+   "6": 0.05586559410509484,
+   "12": -0.47057975859295764
+  },
+  "stat": "t -1.82 (t_adj -1.56)",
+  "secondary": "C2: +1.1% (t 0.30); euro-20: -16.2%; EM-1 rule: 2 of 4 significant, not met"
+ },
+ {
+  "test": "Nepal B4",
+  "economies": 1,
+  "window": "2023-01-2025-09",
+  "rule": "H better than B at >= 3 of 4 horizons (directional)",
+  "verdict": "NOT PASSED",
+  "pooled": null,
+  "per_h": {
+   "1": -0.016175848486800204,
+   "3": -0.03393432873222735,
+   "6": -0.12058196139051369,
+   "12": -0.15713666286455785
+  },
+  "stat": "H better at 0 of 4",
+  "secondary": ""
+ },
+ {
+  "test": "Nepal B5",
+  "economies": 1,
+  "window": "2026 targets",
+  "rule": "H better than B at >= 3 of 4 horizons (directional)",
+  "verdict": "NOT PASSED",
+  "pooled": null,
+  "per_h": {
+   "1": -0.01085808708432201,
+   "3": -0.1292114789916432,
+   "6": -0.12347257067536432,
+   "12": -0.9654861587567709
+  },
+  "stat": "H better at 0 of 4",
+  "secondary": ""
+ },
+ {
+  "test": "Nepal B4+B5",
+  "economies": 1,
+  "window": "B4 and B5 combined",
+  "rule": "H better than B at >= 3 of 4 horizons (directional)",
+  "verdict": "NOT PASSED",
+  "pooled": null,
+  "per_h": {
+   "1": -0.01581600740948952,
+   "3": -0.04377760980395751,
+   "6": -0.12091766386297631,
+   "12": -0.24786366460669806
+  },
+  "stat": "H better at 0 of 4",
+  "secondary": ""
+ },
+ {
+  "test": "Nepal VAR_Ext (extra benchmark)",
+  "economies": 1,
+  "window": "B4+B5 targets",
+  "rule": "descriptive (registered as an extra benchmark, no pass rule)",
+  "verdict": "descriptive",
+  "pooled": null,
+  "per_h": {
+   "1": -0.12235510584572706,
+   "3": -0.09262787858871091,
+   "6": -0.12875124870211763,
+   "12": -0.4152704264975722
+  },
+  "stat": "",
+  "secondary": ""
+ },
+ {
+  "test": "Nepal BVAR_Ext (extra benchmark)",
+  "economies": 1,
+  "window": "B4+B5 targets",
+  "rule": "descriptive (registered as an extra benchmark, no pass rule)",
+  "verdict": "descriptive",
+  "pooled": null,
+  "per_h": {
+   "1": 0.019827990105298232,
+   "3": 0.018169284947674558,
+   "6": -0.046271201618516056,
+   "12": -0.13931337406943434
+  },
+  "stat": "",
+  "secondary": ""
+ }
+]

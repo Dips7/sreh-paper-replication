@@ -1,0 +1,77 @@
+{
+ "EM-1": {
+  "registered": {
+   "verdict": "success",
+   "pooled_H": 0.04694263366670093,
+   "n_significant": 4
+  },
+  "best_H_h": [
+   "3",
+   0.06890341910450948
+  ],
+  "best_cell": [
+   "EQ",
+   "3",
+   0.07225342668475476,
+   1.5069362636386829e-05
+  ],
+  "cells_positive": 16,
+  "best_period": "H h=12 2020plus: +11.9%"
+ },
+ "AE-1": {
+  "registered": {
+   "verdict": "success",
+   "pooled_H": 0.07770447603738362,
+   "n_significant": 3
+  },
+  "best_H_h": [
+   "12",
+   0.1028336155177767
+  ],
+  "best_cell": [
+   "EQ",
+   "12",
+   0.12016600160629765,
+   0.004962515583130674
+  ],
+  "cells_positive": 14,
+  "best_period": "H h=1 pre2020: +13.3%"
+ },
+ "HB-1 (37)": {
+  "registered": {
+   "verdict": "not passed",
+   "pooled_H": -0.05412453861071653,
+   "t_adj": -1.1943067679488157
+  },
+  "best_H_h": [
+   "1",
+   -0.0013951392218150005
+  ],
+  "best_cell": [
+   "EQ",
+   "12",
+   0.05022682641379839,
+   null
+  ],
+  "cells_positive": 6,
+  "best_period": ""
+ },
+ "HB-1 (118, secondary)": {
+  "registered": {
+   "verdict": "secondary",
+   "pooled_H": -0.05067434562171935
+  },
+  "best_H_h": [
+   "1",
+   0.007784393816427038
+  ],
+  "best_cell": [
+   "RB",
+   "3",
+   0.03245962025346005,
+   null
+  ],
+  "cells_positive": 6,
+  "best_period": ""
+ }
+}
